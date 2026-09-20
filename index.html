@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a1a1a">
+  <title>Aryana Kabir | CS Student, Creator &amp; Builder</title>
+  <meta name="description" content="Portfolio of Aryana Kabir, a Computer Science student focused on mobile development, data analysis and QA testing.">
+
+  <!-- Tiny "AK" icon for the browser tab -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a1a1a'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='white'%3EAK%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts (free from Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Leckerli+One&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Arrow icon used by the "Overview" and "Key Results" labels -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 9v9H9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <!-- ===== Floating menu ===== -->
+  <header>
+    <nav class="pill-nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <!-- Appears automatically once resume.pdf is in your folder -->
+      <a href="resume.pdf" target="_blank" rel="noopener" data-resume hidden>Resume</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== Intro ===== -->
+    <section class="hero page-pad" id="home">
+      <div class="split">
+        <!-- Your photo goes in the images folder as hero.jpg -->
+        <div class="media">
+          <span class="media-fallback">Add your photo as images/hero.jpg</span>
+          <img src="images/hero.jpg" alt="Portrait of Aryana Kabir" onerror="this.remove()">
+        </div>
+
+        <div class="box hero-box">
+          <h1>
+            <span class="name">Aryana Kabir</span>
+            <span class="role">Computer Science Student ✨</span>
+          </h1>
+          <hr>
+          <p class="hero-lead">
+            Curious by nature. Cat person at heart
+          </p>
+        </div>
+      </div>
+
+      <div class="script-wrap" aria-hidden="true">
+        <span class="script-name" data-text="Aryana Kabir">Aryana Kabir</span>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="about page-pad" id="about">
+      <div class="about-grid">
+        <h2 class="display">Hey, I'm Aryana,</h2>
+
+        <div class="about-copy">
+          <ul class="chips">
+            <li>mobile development</li>
+            <li>data analyst</li>
+            <li>QA testing</li>
+          </ul>
+
+          <p>
+            a Bachelor of Computer Science student at Sheridan College specializing in mobile computing.
+            I'm passionate about creating impactful, user-friendly applications and also have strong interests
+            in data analysis and quality assurance.<br>
+            With hands-on experience in app development, software testing, and data handling, I bring a solid
+            understanding of software design principles and a keen eye for detail. I enjoy bringing ideas to life
+            through clean, efficient code while ensuring quality, performance, and accuracy in every project.
+          </p>
+          <p>
+            I have a proven track record of collaborating effectively in team environments, and I am currently
+            preparing for co-op and internship opportunities in mobile development, QA testing, and data analysis.
+          </p>
+
+          <a class="pill-button" href="#contact">Let's Collaborate</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="projects page-pad" id="projects">
+      <h2 class="display">Projects</h2>
+
+      <!--
+        HOW TO ADD OR REMOVE A PROJECT
+        Copy everything from one <article> to its </article>, paste it below the last project,
+        then change the text and the image name. The layout flips left/right by itself.
+      -->
+
+      <!-- Project 1 -->
+      <article class="split project">
+        <div class="media">
+          <span class="media-fallback">Add your image as images/project-1.jpg</span>
+          <img src="images/project-1.jpg" alt="Screenshot of Project One" onerror="this.remove()">
+        </div>
+        <div class="box project-box">
+          <h3>
+            <span class="name">Project One</span>
+            <span class="role">Mobile App</span>
+          </h3>
+          <div class="project-details">
+            <p class="meta"><span>2025</span><span>Mobile Developer</span></p>
+
+            <h4 class="label"><svg aria-hidden="true"><use href="#arrow"/></svg>Overview</h4>
+            <p>[Describe the project in two or three sentences: what it is, who it is for, and what you built.]</p>
+
+            <h4 class="label"><svg aria-hidden="true"><use href="#arrow"/></svg>Key Results</h4>
+            <ul class="results">
+              <li>[Result or feature 1]</li>
+              <li>[Result or feature 2]</li>
+              <li>[Result or feature 3]</li>
+            </ul>
+
+            <p class="project-link"><a href="https://github.com/your-username/project-one">View on GitHub</a></p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="split project">
+        <div class="media">
+          <span class="media-fallback">Add your image as images/project-2.jpg</span>
+          <img src="images/project-2.jpg" alt="Screenshot of Project Two" onerror="this.remove()">
+        </div>
+        <div class="box project-box">
+          <h3>
+            <span class="name">Project Two</span>
+            <span class="role">Data Analysis</span>
+          </h3>
+          <div class="project-details">
+            <p class="meta"><span>2025</span><span>Data Analyst</span></p>
+
+            <h4 class="label"><svg aria-hidden="true"><use href="#arrow"/></svg>Overview</h4>
+            <p>[Describe the project in two or three sentences: what data you used, what question you answered, and which tools you used.]</p>
+
+            <h4 class="label"><svg aria-hidden="true"><use href="#arrow"/></svg>Key Results</h4>
+            <ul class="results">
+              <li>[Finding or result 1]</li>
+              <li>[Finding or result 2]</li>
+              <li>[Finding or result 3]</li>
+            </ul>
+
+            <p class="project-link"><a href="https://github.com/your-username/project-two">View on GitHub</a></p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="split project">
+        <div class="media">
+          <span class="media-fallback">Add your image as images/project-3.jpg</span>
+          <img src="images/project-3.jpg" alt="Screenshot of Project Three" onerror="this.remove()">
+        </div>
+        <div class="box project-box">
+          <h3>
+            <span class="name">Project Three</span>
+            <span class="role">QA Testing</span>
+          </h3>
+          <div class="project-details">
+            <p class="meta"><span>2025</span><span>QA Tester</span></p>
+
+            <h4 class="label"><svg aria-hidden="true"><use href="#arrow"/></svg>Overview</h4>
+            <p>[Describe the project in two or three sentences: what you tested, how you tested it, and what you found.]</p>
+
+            <h4 class="label"><svg aria-hidden="true"><use href="#arrow"/></svg>Key Results</h4>
+            <ul class="results">
+              <li>[Result 1]</li>
+              <li>[Result 2]</li>
+              <li>[Result 3]</li>
+            </ul>
+
+            <p class="project-link"><a href="https://github.com/your-username/project-three">View on GitHub</a></p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="contact page-pad" id="contact">
+      <h2 class="display">Contact</h2>
+      <div class="box contact-box">
+        <p class="contact-lead">
+          Feel free to reach out!
+        </p>
+        <ul class="chips chips-links">
+          <li><a href="https://www.linkedin.com/in/aryanakabir">LinkedIn</a></li>
+          <li><a href="https://github.com/your-username">GitHub</a></li>
+          <li><a href="mailto:kabirar@sheridancollege.ca">Email</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer page-pad">
+    <p>&copy; 2026 Aryana Kabir</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
