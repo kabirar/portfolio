@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f5ec">
+  <title>Projects | Aryana Kabir</title>
+  <meta name="description" content="Projects by Aryana Kabir: LLM evaluation, team scheduling, IoT and mobile apps.">
+
+  <!-- Tiny "AK" icon for the browser tab -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f9f5ec'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='32' text-anchor='middle' fill='%2392671f'%3EAK%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts (free from Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- Icons used by the buttons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="icon-github" viewBox="0 0 24 24"><path d="M8 6.5 2.5 12 8 17.5M16 6.5l5.5 5.5-5.5 5.5"/></symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="2.5"/><path d="M7.5 10.5V17M7.5 7v.2M11.5 17v-6.5M11.5 13.5c0-3.8 5-3.8 5 0V17"/></symbol>
+    <symbol id="icon-cv" viewBox="0 0 24 24"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8zM14 2.5V8h5.5M8.5 12.5h7M8.5 16.5h7"/></symbol>
+    <symbol id="icon-email" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6.5 9 7 9-7"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="shell">
+    <!-- The header and menu below are the same on every page. If you change one, change them all. -->
+    <header class="masthead">
+      <div class="identity">
+        <p class="site-name"><a href="../">Aryana Kabir</a></p>
+        <p class="tagline">Honours BSc Computer Science (Mobile Computing) · Sheridan College · Oakville, ON</p>
+      </div>
+      <div class="actions">
+        <a class="button" href="https://github.com/kabirar" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub</a>
+        <a class="button" href="https://www.linkedin.com/in/aryanakabir" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-linkedin"/></svg>LinkedIn</a>
+        <!-- cv/ opens Aryana_Kabir_CV.pdf once that file is in the main folder -->
+        <a class="button" href="../cv/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-cv"/></svg>CV</a>
+        <a class="button" href="mailto:kabirar@sheridancollege.ca"><svg aria-hidden="true"><use href="#icon-email"/></svg>Email</a>
+      </div>
+    </header>
+
+    <nav class="rail" aria-label="Main">
+      <a href="../">About</a>
+      <a href="../projects/" aria-current="page">Projects</a>
+      <a href="../experience/">Experience</a>
+    </nav>
+
+    <main id="main">
+      <h1>Projects</h1>
+
+      <!--
+        HOW TO ADD A PROJECT
+        Copy everything from one <li class="project"> to its </li>, paste it where you want it, then change the text.
+      -->
+      <ul class="projects">
+        <li class="project">
+          <details>
+            <summary><h2>LLM Evaluation Harness</h2></summary>
+            <div class="project-details">
+              <p class="stack">Python, MCP, pytest, GitHub Actions, Claude Code</p>
+              <ul>
+                <li>Tests an LLM booking assistant that calls tools through an MCP server, using a 40-case golden dataset in 6 categories.</li>
+                <li>Repeats and scores each answer on tool choice, arguments, content and refusals, and fails the run when quality drops.</li>
+                <li>48 pytest tests run on every change in GitHub Actions.</li>
+                <li>Security checks catch system-prompt leaks, prompt injection and role escalation.</li>
+              </ul>
+            </div>
+          </details>
+          <a class="button" href="https://github.com/kabirar/schedoro-eval-harness" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub<span class="visually-hidden">: LLM Evaluation Harness</span></a>
+        </li>
+        <li class="project">
+          <details>
+            <summary><h2>Schedoro: Team Scheduling App</h2></summary>
+            <div class="project-details">
+              <p class="stack">Python, FastAPI, MongoDB, React Native, pytest</p>
+              <ul>
+                <li>Capstone project with a team of 3, October 2026 to present.</li>
+                <li>Building appointment scheduling and analytics, from REST endpoints and data models to mobile screens.</li>
+                <li>Double-booking detection that returns HTTP 409 when a worker is already booked.</li>
+                <li>14 pytest tests cover edits, deletes, scheduling clashes, invalid times and analytics.</li>
+                <li>Closed an authorization gap so only managers can edit or delete appointments.</li>
+              </ul>
+            </div>
+          </details>
+          <a class="button" href="https://github.com/Schedoro/Schedoro" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub<span class="visually-hidden">: Schedoro: Team Scheduling App</span></a>
+        </li>
+        <li class="project">
+          <details>
+            <summary><h2>Smart Cat Fountain</h2></summary>
+            <div class="project-details">
+              <p class="stack">Raspberry Pi 5, Python, sensors, MOSFET pumps, Blender simulation</p>
+              <ul>
+                <li>A fountain that refills and drains itself, designed with a team of 5 in Fall 2026.</li>
+                <li>Built the dirty-water drain system, with safety interlocks for 6 fault conditions such as a nearby cat or a full tank.</li>
+                <li>Checked the circuit and code in a Raspberry Pi simulator and a 3D Blender simulation.</li>
+              </ul>
+            </div>
+          </details>
+          <!-- TODO: no public repo found. When there is one, replace this span with:
+               <a class="button" href="REPO-URL" target="_blank" rel="noopener noreferrer"> ... </a> -->
+          <span class="button is-unavailable" title="Code not public yet"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub<span class="visually-hidden">: code not public yet</span></span>
+        </li>
+        <li class="project">
+          <details>
+            <summary><h2>Pizza Ordering App</h2></summary>
+            <div class="project-details">
+              <p class="stack">Swift, Core Data</p>
+              <ul>
+                <li>An iOS app with 3 core workflows: pizza customization, menu and order history.</li>
+                <li>Orders are saved on the device with Core Data.</li>
+                <li>Iterative testing and debugging resolved data persistence and UI issues.</li>
+              </ul>
+            </div>
+          </details>
+          <!-- TODO: no public repo found. When there is one, replace this span with:
+               <a class="button" href="REPO-URL" target="_blank" rel="noopener noreferrer"> ... </a> -->
+          <span class="button is-unavailable" title="Code not public yet"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub<span class="visually-hidden">: code not public yet</span></span>
+        </li>
+        <li class="project">
+          <details>
+            <summary><h2>Room Booking App</h2></summary>
+            <div class="project-details">
+              <p class="stack">C#, OOP, database integration</p>
+              <ul>
+                <li>Built with a team of 3, with real-time booking updates and room availability.</li>
+                <li>Designed reusable UI components and database logic with object-oriented principles.</li>
+              </ul>
+            </div>
+          </details>
+          <!-- TODO: no public repo found. When there is one, replace this span with:
+               <a class="button" href="REPO-URL" target="_blank" rel="noopener noreferrer"> ... </a> -->
+          <span class="button is-unavailable" title="Code not public yet"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub<span class="visually-hidden">: code not public yet</span></span>
+        </li>
+      </ul>
+    </main>
+  </div>
+</body>
+</html>
