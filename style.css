@@ -3,22 +3,24 @@
    Change colors, fonts and sizes in the block below.
    ========================================================= */
 :root {
-  --paper: #f9f5ec;
-  --ink: #1f1d1a;
-  --muted: #6b6459;
-  --accent: #92671f;        /* ochre: page heading + active menu link */
-  --rule: #d9c6a5;          /* main divider lines */
-  --rule-soft: #e4dccd;     /* lines between jobs */
-  --button-line: #cfc7b8;
+  --paper: #f6f2e9;
+  --card: #f6e2a6;          /* yellow boxes */
+  --ink: #24221c;
+  --card-muted: #51401e;    /* smaller text on yellow */
+  --heading: #70490e;       /* page headings */
+  --accent: #805714;        /* active menu link */
+  --card-line: #d3b66e;     /* thin outline of the About box */
+  --button-line: #cec5b4;
+  --button-line-card: #a98849;
 
-  --serif: "Gelasio", Georgia, "Times New Roman", serif;
+  --serif: Georgia, "Gelasio", "Times New Roman", serif;
   --sans: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
 
-  --fs-name: clamp(2.25rem, 2.95vw, 3rem);
-  --fs-heading: clamp(2.1rem, 2.65vw, 2.75rem);
-  --fs-intro: clamp(1.2rem, 1.55vw, 1.6rem);
-  --fs-row: clamp(1.2rem, 1.7vw, 1.75rem);
-  --fs-nav: clamp(1.1rem, 1.35vw, 1.4rem);
+  --fs-name: clamp(2.4rem, 3.3vw, 3.125rem);
+  --fs-heading: clamp(2.2rem, 3.05vw, 2.9rem);
+  --fs-intro: clamp(1.2rem, 1.59vw, 1.5rem);
+  --fs-row: clamp(1.2rem, 1.74vw, 1.64rem);
+  --fs-nav: clamp(1.1rem, 1.32vw, 1.25rem);
 }
 
 /* ===== Basics ===== */
@@ -59,7 +61,7 @@ h2,
 }
 
 h1 {
-  color: var(--accent);
+  color: var(--heading);
   font-size: var(--fs-heading);
 }
 
@@ -103,7 +105,7 @@ summary:focus-visible {
   grid-template-rows: auto 1fr;
   max-width: 100rem;
   margin: 0 auto;
-  padding: clamp(2rem, 3.6vw, 3.5rem) 5.4% 4rem 2.7%;
+  padding: clamp(2rem, 4vw, 4rem) 5.4% 4rem 2.7%;
 }
 
 .masthead {
@@ -123,8 +125,8 @@ summary:focus-visible {
 }
 
 .tagline {
-  max-width: 18.25rem;
-  margin-top: 0.6rem;
+  max-width: 18.75rem;
+  margin-top: 0.5rem;
   font-size: 0.95rem;
   line-height: 1.4;
 }
@@ -135,9 +137,8 @@ summary:focus-visible {
   justify-content: flex-end;
   align-content: flex-start;
   gap: 0.6rem;
-  min-height: 8.5rem;
-  padding: 0.9rem 0 1.5rem;
-  border-bottom: 1.5px solid var(--rule);
+  min-height: 9.8rem;
+  padding: 0.35rem 0 1.5rem;
 }
 
 .button {
@@ -148,7 +149,7 @@ summary:focus-visible {
   padding: 0 0.95rem;
   border: 1px solid var(--button-line);
   border-radius: 0.55rem;
-  font-size: 1.05rem;
+  font-size: 1rem;
   line-height: 1;
   text-decoration: none;
   white-space: nowrap;
@@ -170,20 +171,14 @@ a.button:hover {
   color: var(--accent);
 }
 
-.button.is-unavailable {
-  border-style: dashed;
-  color: var(--muted);
-  cursor: default;
-}
-
 .rail {
   position: sticky;
   top: 2rem;
   align-self: start;
   justify-self: start;
   display: grid;
-  gap: 0.4rem;
-  padding-top: 1.9rem;
+  gap: 0.35rem;
+  padding-top: 0.5rem;
   font-family: var(--serif);
   font-size: var(--fs-nav);
 }
@@ -205,7 +200,7 @@ a.button:hover {
 
 main {
   min-width: 0;
-  padding-top: 3.5rem;
+  padding-top: 0.5rem;
 }
 
 .intro {
@@ -218,16 +213,19 @@ main {
 /* ===== About ===== */
 .about {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 30%;
-  gap: clamp(2rem, 9%, 6rem);
-  padding-bottom: 3.5rem;
-  border-bottom: 1.5px solid var(--rule);
+  grid-template-columns: minmax(0, 1fr) 31.5%;
+  gap: clamp(2rem, 7.5%, 4.5rem);
+  margin-top: -0.5rem;   /* lines the box up with the top of the menu */
+  padding: clamp(1.25rem, 2.15vw, 2.25rem);
+  background: var(--card);
+  border: 1px solid var(--card-line);
+  border-radius: 6px;
 }
 
 .portrait {
   aspect-ratio: 10 / 13;
-  border: 2px solid var(--rule);
-  border-radius: 0.6rem;
+  border: 1px solid var(--button-line-card);
+  border-radius: 0.5rem;
   overflow: hidden;
 }
 
@@ -239,21 +237,32 @@ main {
   object-position: 48% 50%;
 }
 
-/* ===== Projects ===== */
-.projects {
-  margin-top: 1.25rem;
+/* ===== Yellow rows (projects and jobs) ===== */
+.projects,
+.jobs {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 1.75rem;
 }
 
+.project,
+.job {
+  background: var(--card);
+  border-radius: 4px;
+}
+
+/* ===== Projects ===== */
 .project {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: start;
   gap: 1.5rem;
-  padding: 1.6rem 0;
+  padding: 0.75rem 0.8rem;
 }
 
-.project + .project {
-  border-top: 1px solid var(--rule);
+.project > .button {
+  background: var(--paper);
+  border-color: var(--button-line-card);
 }
 
 .project h2,
@@ -275,10 +284,11 @@ main {
   display: none;
 }
 
-/* The small + that turns into a minus sign when a project is open */
+/* A small + shows when you point at a project. It becomes a minus sign when the project is open. */
 .project summary::after {
   content: "+";
-  color: var(--accent);
+  opacity: 0;
+  color: var(--heading);
   font-size: 1.3rem;
   font-weight: 400;
   line-height: 1;
@@ -288,8 +298,21 @@ main {
   content: "\2212";
 }
 
+.project summary:hover::after,
+.project summary:focus-visible::after,
+.project details[open] summary::after {
+  opacity: 1;
+}
+
+/* Touch screens have no pointer, so the + always shows there */
+@media (hover: none) {
+  .project summary::after {
+    opacity: 1;
+  }
+}
+
 .project summary:hover h2 {
-  color: var(--accent);
+  color: var(--heading);
 }
 
 .project-details {
@@ -299,7 +322,7 @@ main {
 
 .stack {
   margin-bottom: 0.9rem;
-  color: var(--muted);
+  color: var(--card-muted);
   font-size: 0.95rem;
 }
 
@@ -316,53 +339,26 @@ main {
   content: "–";
   position: absolute;
   left: 0;
-  color: var(--accent);
+  color: var(--heading);
 }
 
 /* ===== Experience ===== */
-.jobs {
-  margin-top: 1rem;
+.nowrap {
+  white-space: nowrap;
 }
 
 .job {
-  position: relative;
-  display: grid;
-  grid-template-columns: 2.6rem minmax(0, 1fr);
-  align-items: center;
-  column-gap: 1rem;
-}
-
-.job img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-/* Short vertical line that links one icon to the next */
-.job + .job::before {
-  content: "";
-  position: absolute;
-  top: -0.6rem;
-  left: 1.3rem;
-  height: 1.2rem;
-  border-left: 1px solid var(--button-line);
-}
-
-.job-line {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 0.2rem 1.5rem;
-  min-height: 4.6rem;
-}
-
-.job + .job .job-line {
-  border-top: 1px solid var(--rule-soft);
+  min-height: 3.75rem;
+  padding: 0.6rem 0.8rem;
 }
 
 .dates {
   flex: none;
-  color: var(--muted);
+  color: var(--card-muted);
   font-size: 0.95rem;
 }
 
@@ -405,14 +401,18 @@ main {
   }
 
   main {
-    padding-top: 1.75rem;
+    padding-top: 1.25rem;
+  }
+
+  .about {
+    margin-top: 0;
   }
 }
 
 @media (max-width: 40rem) {
   .about {
     grid-template-columns: 1fr;
-    padding-bottom: 2.5rem;
+    gap: 1.75rem;
   }
 
   .portrait {
@@ -423,7 +423,6 @@ main {
   .project {
     position: relative;
     display: block;
-    padding: 1.1rem 0;
   }
 
   .project summary {
@@ -432,19 +431,19 @@ main {
 
   .project > .button {
     position: absolute;
-    top: 1.1rem;
-    right: 0;
+    top: 0.75rem;
+    right: 0.8rem;
   }
 
-  .job-line {
+  .projects,
+  .jobs {
+    gap: 0.85rem;
+    margin-top: 1.25rem;
+  }
+
+  .job {
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
-    padding: 0.8rem 0;
-  }
-
-  /* The icon rows are taller here, so the connecting line would float */
-  .job + .job::before {
-    display: none;
   }
 }
